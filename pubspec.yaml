@@ -1,0 +1,57 @@
+name: faith_companion
+description: AI-powered multilingual Bible app
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.4.0
+
+  # Local Bible (SQLite)
+  sqflite: ^2.3.0
+  sqflite_common_ffi_web: any
+  path: ^1.8.3
+
+  # App data storage
+  isar: ^3.1.0
+  isar_flutter_libs: ^3.1.0
+  path_provider: ^2.1.1
+
+  # Google Gemini AI
+  google_generative_ai: ^0.4.0
+
+  # Preferences
+  shared_preferences: ^2.2.2
+
+  # Fonts
+  google_fonts: ^6.1.0
+
+  # UI extras
+  shimmer: ^3.0.0
+  flutter_markdown: ^0.6.18
+
+  # Sharing
+  share_plus: ^7.2.1
+
+  # Date formatting
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  isar_generator: ^3.1.0
+  build_runner: ^2.4.6
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/bibles/english.json
+    - assets/bibles/telugu.json
+    - assets/bibles/hindi.json
+    - assets/bibles/book_names.json
